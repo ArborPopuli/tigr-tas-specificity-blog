@@ -197,12 +197,12 @@ Needs only numpy.
 ## References
 
 1. Faure G, Saito M, Wilkinson ME, et al. **TIGR-Tas: a family of modular RNA-guided
-   DNA-targeting systems in prokaryotes and their viruses.** *Science* 388, eadv9789 (2025).
+   DNA-targeting systems in prokaryotes and their viruses**. *Science* 388, eadv9789 (2025).
    doi:10.1126/science.adv9789
 2. Guan K, Appleby NM, Shelley G, et al. **Asymmetric DNA targeting by RNA-guided
    TIGR-Tas systems.** bioRxiv (2026). doi:10.64898/2026.08.11.744272
 3. Zhou R, Zhan Y, Sun Y, et al. **Molecular basis of single-mismatch-induced
-   nuclease-to-nickase conversion in TIGR–TasH.** *Nucleic Acids Research* 54(14):gkag743
+   nuclease-to-nickase conversion in TIGR–TasH**. *Nucleic Acids Research* 54(14):gkag743
    (2026). doi:10.1093/nar/gkag743
 4. Cai Z, Sang Y, Xu L, et al. **Multiplex genome engineering in yeast using the
    TIGR-Tas system.** bioRxiv (2026). doi:10.64898/2026.07.30.739390
@@ -210,7 +210,7 @@ Needs only numpy.
    hybridization, and product release in the archaeal RNA-guided DNA nuclease TasR.**
    bioRxiv (2026). doi:10.64898/2026.11.30.770296
 6. Yang J, Wang T, Liu Z, et al. **Molecular basis for dual-spacer-guided target
-   cleavage by the TIGR-TasH system.** *Molecular Cell* (2026).
+   cleavage by the TIGR-TasH system**. *Molecular Cell* (2026).
    doi:10.1016/j.molcel.2026.02.017
 7. Durrant MG, Perry NT, Pai JJ, et al. **Bridge RNAs direct programmable recombination
    of target and donor DNA.** *Nature* 630, 984–993 (2024). doi:10.1038/s41586-024-07552-4

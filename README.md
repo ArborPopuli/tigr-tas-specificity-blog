@@ -7,6 +7,8 @@ A technical note (blog post) + a small calculator:
 > Technical note — not peer reviewed, no new experimental data.
 > Mismatch classes are from Faure et al. 2025 (Science); arithmetic is mine.
 
+**Code: MIT; text & figures: CC BY 4.0.**
+
 ## Read
 
 - `blog/index.md` — the post (with figures in `blog/assets/`).
@@ -19,7 +21,7 @@ blog/assets/fig1..fig5.png       five figures
 src/tigr_specificity.py          calculator: class map, expected off-targets, P(clean)
 data/tolerance_classes.json      the 18-position mismatch class map
 data/empirical_results.json      real-sequence spot checks (phiX, E. coli, human)
-CITATION.cff                     citation metadata (edit authors/DOI before publishing)
+CITATION.cff                     citation metadata
 LICENSE-CC-BY-4.0.txt            text + figures
 LICENSE-MIT.txt                  code
 requirements.txt                 numpy
