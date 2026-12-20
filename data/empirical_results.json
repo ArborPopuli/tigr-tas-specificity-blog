@@ -1,0 +1,44 @@
+{
+  "phiX174": {
+    "accession": "NC_001422.1",
+    "length_bp": 5386,
+    "gc": 0.4476,
+    "windows_18mers": 5369,
+    "distinct_18mers": 5369,
+    "duplicated_18mers": 0,
+    "frac_guides_with_h1_neighbour": 0.0,
+    "mean_h1_neighbours": 0.0,
+    "random_model_expected_mean_h1": 4.23e-06,
+    "verdict": "fully consistent with random model"
+  },
+  "human_chr1_1Mb_window": {
+    "accession": "NC_000001.11:1000001-1006000",
+    "length_bp": 6000,
+    "gc": 0.647,
+    "windows_18mers": 5983,
+    "distinct_18mers": 5960,
+    "duplicated_18mers_windows": 45,
+    "frac_duplicated": 0.008,
+    "max_copy_number": 3,
+    "random_model_expected_duplicates": 0.00026,
+    "frac_guides_with_h1_neighbour": 0.01,
+    "mean_h1_neighbours": 0.01,
+    "random_model_expected_mean_h1": 5e-06,
+    "verdict": "repeat-rich: ~3000x excess duplicated 18-mers vs random model; h1 excess ~2000x"
+  },
+  "analytic_repeat_correction": {
+    "formula": "E[perfect off-targets] = G*4^-18 * (1 + (c-1)*f)",
+    "examples": {
+      "f=0.10,c=5": 0.061,
+      "f=0.20,c=10": 0.122,
+      "f=0.50,c=50": 1.113
+    }
+  },
+  "synthetic_repeat_genome_demo": {
+    "period_bp": 50,
+    "copies": 40,
+    "duplicated_windows_frac": 0.221,
+    "repeat_block_guide_offtargets": 39,
+    "random_guide_offtargets": 0
+  }
+}

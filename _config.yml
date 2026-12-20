@@ -1,0 +1,14 @@
+theme: minima
+title: "TIGR-Tas specificity note"
+description: "Technical note (not peer reviewed): a design-rule sketch for TIGR-Tas guides"
+author: ArborPopuli
+plugins:
+  - jekyll-relative-links
+exclude:
+  - AGENT_PROMPT.md
+  - src
+  - data
+  - requirements.txt
+  - CITATION.cff
+  - LICENSE-MIT.txt
+  - LICENSE-CC-BY-4.0.txt
